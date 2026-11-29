@@ -1,4 +1,4 @@
-FROM ghcr.io/utopia-planitia/docker-buildx-cli:latest@sha256:96a56478dfc307d79f92eb2520dbf778a48bcf32a9c6c211756d6184c544cf59
+FROM ghcr.io/utopia-planitia/docker-buildx-cli:latest@sha256:8251e4775ad634e2894fb1c4927c5580da4dd3dfecd991364c31d4323a3eea82
 
 WORKDIR /workdir
 COPY . /workdir
