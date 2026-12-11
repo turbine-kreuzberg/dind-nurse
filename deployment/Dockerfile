@@ -1,5 +1,5 @@
 # dependencies download
-FROM docker:29.10.1@sha256:637dfe00c0d4978768f4037864ecf8cb35f7a7ca6125f588fda21846f324141f AS dependencies
+FROM docker:29.10.2@sha256:ea4198646b458d9ba65d6d44df09d10552b16f0daf72d19444efbaa0f1c5728e AS dependencies
 ENV BUILDX_VERSION=v0.39.1
 RUN set -eux; \
     wget -q -O /docker-buildx "https://github.com/docker/buildx/releases/download/${BUILDX_VERSION:?}/buildx-${BUILDX_VERSION:?}.linux-amd64"; \
